@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <div class="logo">
+                GALLERY<span>.</span>
+            </div>
+
+            <div class="nav-text">
+                Curated Essentials
+            </div>
+
+        </nav>
+
+
+        <div class="hero">
+
+            <span class="eyebrow">
+                 FEATURED IMAGES
+            </span>
+
+            <h1>
+               Image Gallery
+            </h1>
+
+            <p>
+                Explore, discover and enjoy beautiful visuals.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <main class="gallery-section">
+
+        <div class="container">
+
+
+            <div class="gallery-top">
+
+                <div>
+                    <span class="section-label">
+                        EXPLORE
+                    </span>
+
+                    <h2>
+                        The Visuals
+                    </h2>
+                </div>
+
+
+                <div class="search-box">
+
+                    <span>⌕</span>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search products..."
+                    >
+
+                </div>
+
+            </div>
+
+
+
+            <div class="filters">
+
+                <button
+                    class="filter-btn active"
+                    data-filter="all">
+                    All
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="beauty">
+                    Beauty
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="fashion">
+                    Fashion
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="accessories">
+                    Accessories
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="home">
+                    Home
+                </button>
+
+            </div>
+
+
+
+            <div class="gallery">
+
+
+                <article
+                    class="gallery-item beauty"
+                    data-name="Lavender Candle"
+                    data-price="$24.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product1.png"
+                            alt="Lavender Candle">
+
+                        <span class="badge">
+                            NEW
+                        </span>
+
+                        <button
+                            class="heart"
+                            aria-label="Add to favorites">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>HOME &nbsp;•&nbsp; BEAUTY</span>
+
+                        <h3>
+                            Lavender Candle
+                        </h3>
+
+                        <p>
+                            $24.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="gallery-item beauty"
+                    data-name="Rose Perfume"
+                    data-price="$48.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product2.png"
+                            alt="Rose Perfume">
+
+                        <span class="badge">
+                            NEW
+                        </span>
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>BEAUTY</span>
+
+                        <h3>
+                            Rose Perfume
+                        </h3>
+
+                        <p>
+                            $48.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="gallery-item fashion"
+                    data-name="Silk Handbag"
+                    data-price="$72.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product3.png"
+                            alt="Silk Handbag">
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>FASHION</span>
+
+                        <h3>
+                            Silk Handbag
+                        </h3>
+
+                        <p>
+                            $72.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="gallery-item accessories"
+                    data-name="Pearl Jewelry"
+                    data-price="$55.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product4.png"
+                            alt="Pearl Jewelry">
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>ACCESSORIES</span>
+
+                        <h3>
+                            Pearl Jewelry
+                        </h3>
+
+                        <p>
+                            $55.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article
+                    class="gallery-item beauty"
+                    data-name="Glow Skincare"
+                    data-price="$32.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product5.png"
+                            alt="Glow Skincare">
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>BEAUTY</span>
+
+                        <h3>
+                            Glow Skincare
+                        </h3>
+
+                        <p>
+                            $32.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="gallery-item home"
+                    data-name="Ceramic Mug"
+                    data-price="$18.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product6.png"
+                            alt="Ceramic Mug">
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>HOME</span>
+
+                        <h3>
+                            Ceramic Mug
+                        </h3>
+
+                        <p>
+                            $18.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <article
+                    class="gallery-item accessories"
+                    data-name="Aesthetic Journal"
+                    data-price="$16.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product7.png"
+                            alt="Aesthetic Journal">
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>ACCESSORIES</span>
+
+                        <h3>
+                            Aesthetic Journal
+                        </h3>
+
+                        <p>
+                            $16.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <article
+                    class="gallery-item home"
+                    data-name="Vanity Mirror"
+                    data-price="$42.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product8.png"
+                            alt="Vanity Mirror">
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>HOME</span>
+
+                        <h3>
+                            Vanity Mirror
+                        </h3>
+
+                        <p>
+                            $42.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <article
+                    class="gallery-item accessories"
+                    data-name="Cloud Headphones"
+                    data-price="$65.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product9.png"
+                            alt="Cloud Headphones">
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>ACCESSORIES</span>
+
+                        <h3>
+                            Cloud Headphones
+                        </h3>
+
+                        <p>
+                            $65.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <article
+                    class="gallery-item fashion"
+                    data-name="Classic Sneakers"
+                    data-price="$60.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product10.png"
+                            alt="Classic Sneakers">
+
+                        <span class="badge">
+                            POPULAR
+                        </span>
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>FASHION</span>
+
+                        <h3>
+                            Classic Sneakers
+                        </h3>
+
+                        <p>
+                            $60.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <article
+                    class="gallery-item home"
+                    data-name="Bloom Flowers"
+                    data-price="$28.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product11.png"
+                            alt="Bloom Flowers">
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>HOME</span>
+
+                        <h3>
+                            Bloom Flowers
+                        </h3>
+
+                        <p>
+                            $28.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="gallery-item accessories"
+                    data-name="Teddy Accessory"
+                    data-price="$22.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product12.png"
+                            alt="Teddy Accessory">
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>ACCESSORIES</span>
+
+                        <h3>
+                            Teddy Accessory
+                        </h3>
+
+                        <p>
+                            $22.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <article
+                    class="gallery-item fashion"
+                    data-name="Elegant Sunglasses"
+                    data-price="$38.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product13.png"
+                            alt="Elegant Sunglasses">
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>FASHION</span>
+
+                        <h3>
+                            Elegant Sunglasses
+                        </h3>
+
+                        <p>
+                            $38.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="gallery-item beauty"
+                    data-name="Lip Gloss"
+                    data-price="$20.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product14.png"
+                            alt="Lip Gloss">
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>BEAUTY</span>
+
+                        <h3>
+                            Lip Gloss
+                        </h3>
+
+                        <p>
+                            $20.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="gallery-item accessories"
+                    data-name="Minimal Watch"
+                    data-price="$85.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product15.png"
+                            alt="Minimal Watch">
+
+                        <span class="badge">
+                            NEW
+                        </span>
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>ACCESSORIES</span>
+
+                        <h3>
+                            Minimal Watch
+                        </h3>
+
+                        <p>
+                            $85.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <article
+                    class="gallery-item home"
+                    data-name="Room Vase"
+                    data-price="$26.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product16.png"
+                            alt="Room Vase">
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>HOME</span>
+
+                        <h3>
+                            Room Vase
+                        </h3>
+
+                        <p>
+                            $26.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <article
+                    class="gallery-item accessories"
+                    data-name="Golden Bracelet"
+                    data-price="$45.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product17.png"
+                            alt="Golden Bracelet">
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>ACCESSORIES</span>
+
+                        <h3>
+                            Golden Bracelet
+                        </h3>
+
+                        <p>
+                            $45.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="gallery-item fashion"
+                    data-name="Travel Pouch"
+                    data-price="$29.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product18.png"
+                            alt="Travel Pouch">
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>FASHION</span>
+
+                        <h3>
+                            Travel Pouch
+                        </h3>
+
+                        <p>
+                            $29.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <article
+                    class="gallery-item home"
+                    data-name="Cozy Diffuser"
+                    data-price="$35.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product19.png"
+                            alt="Cozy Diffuser">
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>HOME</span>
+
+                        <h3>
+                            Cozy Diffuser
+                        </h3>
+
+                        <p>
+                            $35.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article
+                    class="gallery-item home"
+                    data-name="Moon Lamp"
+                    data-price="$40.00">
+
+                    <div class="image-container">
+
+                        <img
+                            src="images/product20.png"
+                            alt="Moon Lamp">
+
+                        <span class="badge">
+                            FAVORITE
+                        </span>
+
+                        <button class="heart">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>HOME</span>
+
+                        <h3>
+                            Moon Lamp
+                        </h3>
+
+                        <p>
+                            $40.00
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+
+            <div
+                class="no-results"
+                id="noResults">
+
+                <h3>
+                    Nothing found
+                </h3>
+
+                <p>
+                    Try another search or category.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <div
+        class="lightbox"
+        id="lightbox">
+
+        <button
+            class="close-btn"
+            id="closeBtn">
+            &times;
+        </button>
+
+
+        <button
+            class="nav-btn prev"
+            id="prevBtn">
+            &#10094;
+        </button>
+
+
+        <div class="lightbox-content">
+
+            <img
+                id="lightboxImage"
+                src=""
+                alt="">
+
+            <div class="lightbox-info">
+
+                <span
+                    id="lightboxCategory">
+                </span>
+
+                <h2
+                    id="lightboxTitle">
+                </h2>
+
+                <p
+                    id="lightboxPrice">
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <button
+            class="nav-btn next"
+            id="nextBtn">
+            &#10095;
+        </button>
+
+    </div>
+
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                GALLERY<span>.</span>
+            </div>
+
+            <p>
+                A curated collection of beautiful
+                things for beautiful moments.
+            </p>
+
+            <div class="footer-line"></div>
+
+            <p class="copyright">
+                © 2026 FEATURED IMAGES
+                &nbsp;•&nbsp;
+                Code Alpha Internship – Task 1
+            </p>
+
+            <p class="tech">
+                Designed & Developed with
+                HTML • CSS • JavaScript
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
